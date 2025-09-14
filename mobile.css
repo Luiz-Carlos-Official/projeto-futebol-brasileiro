@@ -1,0 +1,102 @@
+@charset "UTF-8";
+
+/* 🎨 Paleta de Cores Inspirada no Futebol Brasileiro */
+:root {
+  --cor-primaria: #16A34A;     /* Verde campo */
+  --cor-secundaria: #FACC15;   /* Amarelo Brasil */
+  --cor-fundo: #F9FAFB;        /* Fundo claro */
+  --cor-fundo-escuro: #111827; /* Fundo dark */
+  --cor-texto: #1F2937;        /* Texto principal */
+  --cor-texto-sec: #4B5563;    /* Texto secundário */
+  --cor-detalhe: #DC2626;      /* Detalhes fortes */
+}
+
+@media (max-width: 768px) {
+  body {
+    background-color: var(--cor-fundo);
+    margin: 0;
+    padding: 10px;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    color: var(--cor-texto);
+    line-height: 1.6;
+  }
+
+  /* ================= HEADER ================= */
+  header {
+    background: linear-gradient(135deg, var(--cor-primaria), var(--cor-secundaria));
+    padding: 20px 10px;
+    text-align: center;
+    border-bottom: 4px solid var(--cor-primaria);
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.2);
+  }
+
+  #titulo1 {
+    margin: 0;
+    color: white;
+    font-size: 2em;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+  }
+
+  /* ================= MENU ================= */
+  #menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 15px;
+  }
+
+  #menu a {
+    font-size: 1.6em;
+    text-decoration: none;
+    color: white;
+    transition: all 0.3s ease;
+  }
+
+  #menu a:hover {
+    color: var(--cor-secundaria);
+    transform: scale(1.2) rotate(-5deg);
+  }
+
+  /* ================= CONTEÚDO ================= */
+  main {
+    padding: 20px;
+  }
+
+  #titulo2 {
+    color: var(--cor-primaria);
+    font-size: 1.5em;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    border-left: 6px solid var(--cor-secundaria);
+    padding-left: 10px;
+  }
+
+  #texto p {
+    text-align: justify;
+    color: var(--cor-texto-sec);
+    font-size: 1em;
+    margin-bottom: 15px;
+  }
+
+  /* ================= IMAGENS ================= */
+  #img {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+  }
+
+  #img img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0px 6px 12px rgba(0,0,0,0.25);
+    transition: 0.3s;
+  }
+
+  #img img:hover {
+    transform: scale(1.05);
+  }
+}

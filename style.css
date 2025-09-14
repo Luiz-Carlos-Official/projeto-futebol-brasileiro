@@ -1,0 +1,133 @@
+@charset "UTF-8";
+
+/* 🎨 Paleta de Cores Inspirada no Futebol Brasileiro */
+:root {
+  --cor-primaria: #16A34A;     /* Verde campo */
+  --cor-secundaria: #FACC15;   /* Amarelo Brasil */
+  --cor-fundo: #F9FAFB;        /* Fundo claro */
+  --cor-fundo-escuro: #111827; /* Fundo dark */
+  --cor-texto: #1F2937;        /* Texto principal */
+  --cor-texto-sec: #4B5563;    /* Texto secundário */
+  --cor-detalhe: #DC2626;      /* Detalhes fortes */
+}
+
+/* 🖥️ Estilos para Desktop */
+@media (min-width: 1025px) {
+  body {
+    background: var(--cor-fundo);
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: var(--cor-texto);
+    line-height: 1.8;
+  }
+
+  /* ================= HEADER ================= */
+  header {
+    background: linear-gradient(90deg, var(--cor-primaria), var(--cor-secundaria));
+    padding: 30px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 6px solid var(--cor-primaria);
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  #titulo1 {
+    margin: 0;
+    color: white;
+    font-size: 3em;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+    transition: 0.3s;
+  }
+
+  #titulo1:hover {
+    color: var(--cor-secundaria);
+    transform: scale(1.05);
+  }
+
+  /* ================= MENU ================= */
+  #menu {
+    display: flex;
+    gap: 40px;
+  }
+
+  #menu a {
+    font-size: 1.8em;
+    text-decoration: none;
+    color: white;
+    transition: all 0.3s ease;
+  }
+
+  #menu a:hover {
+    color: var(--cor-secundaria);
+    transform: scale(1.2) rotate(-5deg);
+  }
+
+  /* ================= CONTEÚDO ================= */
+  main {
+    padding: 40px 100px;
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  #titulo2 {
+    color: var(--cor-primaria);
+    font-size: 2em;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    border-left: 8px solid var(--cor-secundaria);
+    padding-left: 14px;
+  }
+
+  #texto p {
+    font-size: 1.2em;
+    text-align: justify;
+    color: var(--cor-texto-sec);
+    margin-bottom: 25px;
+  }
+
+  /* ================= IMAGENS ================= */
+  #img {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+  }
+
+  #img img {
+    width: 85%;
+    max-width: 900px;
+    border-radius: 18px;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.35);
+    transition: transform 0.4s ease;
+  }
+
+  #img img:hover {
+    transform: scale(1.1);
+  }
+
+  /* ================= FOOTER (extra opcional) ================= */
+  footer {
+    background: var(--cor-fundo-escuro);
+    color: #eee;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+    margin-top: 40px;
+  }
+
+  footer a {
+    color: var(--cor-secundaria);
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  footer a:hover {
+    text-decoration: underline;
+  }
+}
